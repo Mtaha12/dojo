@@ -1,0 +1,419 @@
+{
+  "_id": {"$oid": "686e51b1d04562fcc00dace5"},
+  "categories": [
+    {
+      "name": "SIEM Solutions",
+      "logo": "https://example.com/siem-logo.png",
+      "tools": [
+        {
+          "name": "Wazuh",
+          "logo": "https://example.com/logos/wazuh.png",
+          "description": "Open-source SIEM and EDR for threat detection, compliance, and response.",
+          "features": [
+            {
+              "title": "Real-Time Forensics",
+              "logo": "https://example.com/wazuh-forensics.png",
+              "short_description": "Analyze logs in real-time for threat detection."
+            },
+            {
+              "title": "Endpoint Detection and Response (EDR)",
+              "logo": "https://example.com/wazuh-edr.png",
+              "short_description": "Monitor and respond to endpoint threats."
+            },
+            {
+              "title": "File Integrity Monitoring",
+              "logo": "https://example.com/wazuh-fim.png",
+              "short_description": "Detect unauthorized file changes."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Detection Coverage",
+              "desc": "Measure the percentage of threats detected."
+            },
+            {
+              "name": "Response Time",
+              "desc": "Track time to respond to incidents."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Slack",
+              "logo": "https://example.com/slack-logo.png",
+              "short_desc": "Send alerts and incident updates to Slack."
+            },
+            {
+              "name": "VirusTotal",
+              "logo": "https://example.com/virustotal-logo.png",
+              "short_desc": "Integrate with VirusTotal for threat intelligence."
+            }
+          ]
+        },
+        {
+          "name": "Security Onion",
+          "logo": "https://example.com/logos/securityonion.png",
+          "description": "Free NSM and log analysis distribution with Suricata, Zeek, and ELK stack.",
+          "features": [
+            {
+              "title": "Network Monitoring",
+              "logo": "https://example.com/securityonion-network.png",
+              "short_description": "Monitor network traffic for anomalies."
+            },
+            {
+              "title": "Packet Capture",
+              "logo": "https://example.com/securityonion-packet.png",
+              "short_description": "Capture packets for forensic analysis."
+            },
+            {
+              "title": "Log Correlation",
+              "logo": "https://example.com/securityonion-log.png",
+              "short_description": "Correlate logs for threat detection."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Threat Visibility",
+              "desc": "Visualize network threats in real-time."
+            },
+            {
+              "name": "Incident Tracking",
+              "desc": "Track and analyze security incidents."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Elasticsearch",
+              "logo": "https://example.com/elasticsearch-logo.png",
+              "short_desc": "Store and search logs with ELK stack."
+            },
+            {
+              "name": "Kibana",
+              "logo": "https://example.com/kibana-logo.png",
+              "short_desc": "Visualize security data and dashboards."
+            }
+          ]
+        },
+        {
+          "name": "AlienVault OSSIM",
+          "logo": "https://example.com/logos/ossim.png",
+          "description": "Open-source SIEM with asset discovery, threat detection, and OTX integration.",
+          "features": [
+            {
+              "title": "Asset Discovery",
+              "logo": "https://example.com/ossim-asset.png",
+              "short_description": "Identify and inventory network assets."
+            },
+            {
+              "title": "Threat Intelligence",
+              "logo": "https://example.com/ossim-threat.png",
+              "short_description": "Leverage OTX for real-time threat data."
+            },
+            {
+              "title": "Event Correlation",
+              "logo": "https://example.com/ossim-correlation.png",
+              "short_description": "Correlate events for ransomware detection."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Threat Detection Rate",
+              "desc": "Measure effectiveness of threat detection."
+            },
+            {
+              "name": "Compliance Reporting",
+              "desc": "Generate reports for PCI DSS compliance."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Open Threat Exchange",
+              "logo": "https://example.com/otx-logo.png",
+              "short_desc": "Integrate with OTX for threat intelligence."
+            },
+            {
+              "name": "Syslog",
+              "logo": "https://example.com/syslog-logo.png",
+              "short_desc": "Send logs to external syslog servers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Protection",
+      "logo": "https://example.com/data-protection-logo.png",
+      "tools": [
+        {
+          "name": "Cryptomator",
+          "logo": "https://example.com/logos/cryptomator.png",
+          "description": "Client-side encryption for cloud-stored files with AES-256.",
+          "features": [
+            {
+              "title": "Cloud Encryption",
+              "logo": "https://example.com/cryptomator-cloud.png",
+              "short_description": "Encrypt files before cloud upload."
+            },
+            {
+              "title": "Zero-Knowledge Storage",
+              "logo": "https://example.com/cryptomator-zero.png",
+              "short_description": "Ensure provider cannot access data."
+            },
+            {
+              "title": "File Vaults",
+              "logo": "https://example.com/cryptomator-vault.png",
+              "short_description": "Create secure file vaults."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Encryption Status",
+              "desc": "Monitor encryption status of vaults."
+            },
+            {
+              "name": "Access Logs",
+              "desc": "Track access to encrypted vaults."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Dropbox",
+              "logo": "https://example.com/dropbox-logo.png",
+              "short_desc": "Sync encrypted vaults with Dropbox."
+            },
+            {
+              "name": "Google Drive",
+              "logo": "https://example.com/googledrive-logo.png",
+              "short_desc": "Store vaults securely in Google Drive."
+            }
+          ]
+        },
+        {
+          "name": "VeraCrypt",
+          "logo": "https://example.com/logos/veracrypt.png",
+          "description": "Disk encryption for secure containers and drives.",
+          "features": [
+            {
+              "title": "Full Disk Encryption",
+              "logo": "https://example.com/veracrypt-disk.png",
+              "short_description": "Encrypt entire drives or partitions."
+            },
+            {
+              "title": "Hidden Volumes",
+              "logo": "https://example.com/veracrypt-hidden.png",
+              "short_description": "Create hidden encrypted volumes."
+            },
+            {
+              "title": "Local Storage Security",
+              "logo": "https://example.com/veracrypt-local.png",
+              "short_description": "Protect local data from ransomware."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Container Status",
+              "desc": "Monitor encryption status of containers."
+            },
+            {
+              "name": "Access Attempts",
+              "desc": "Track attempts to access encrypted drives."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Windows Explorer",
+              "logo": "https://example.com/windows-logo.png",
+              "short_desc": "Mount encrypted volumes in Explorer."
+            },
+            {
+              "name": "Linux File Manager",
+              "logo": "https://example.com/linux-logo.png",
+              "short_desc": "Integr integrate with Linux file systems."
+            }
+          ]
+        },
+        {
+          "name": "OpenDLP",
+          "logo": "https://example.com/logos/opendlp.png",
+          "description": "Data loss prevention for identifying and protecting sensitive data.",
+          "features": [
+            {
+              "title": "Sensitive Data Scanning",
+              "logo": "https://example.com/opendlp-scan.png",
+              "short_description": "Scan for sensitive data like credit cards."
+            },
+            {
+              "title": "Data Leak Prevention",
+              "logo": "https://example.com/opendlp-leak.png",
+              "short_description": "Prevent unauthorized data transfers."
+            },
+            {
+              "title": "Agent-Based Monitoring",
+              "logo": "https://example.com/opendlp-agent.png",
+              "short_description": "Monitor endpoints for data leaks."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Data Discovery",
+              "desc": "Track discovery of sensitive data."
+            },
+            {
+              "name": "Policy Violations",
+              "desc": "Monitor violations of DLP policies."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Syslog",
+              "logo": "https://example.com/syslog-logo.png",
+              "short_desc": "Send DLP alerts to syslog servers."
+            },
+            {
+              "name": "SMTP",
+              "logo": "https://example.com/smtp-logo.png",
+              "short_desc": "Email alerts for DLP violations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IAM Solutions",
+      "logo": "https://example.com/iam-logo.png",
+      "tools": [
+        {
+          "name": "Keycloak",
+          "logo": "https://example.com/logos/keycloak.png",
+          "description": "Enterprise-grade open-source identity and access management platform.",
+          "features": [
+            {
+              "title": "SSO",
+              "logo": "https://example.com/keycloak-sso.png",
+              "short_description": "Single sign-on for seamless access."
+            },
+            {
+              "title": "MFA",
+              "logo": "https://example.com/keycloak-mfa.png",
+              "short_description": "Multi-factor authentication for security."
+            },
+            {
+              "title": "Identity Brokering",
+              "logo": "https://example.com/keycloak-broker.png",
+              "short_description": "Integrate with external identity providers."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Login Activity",
+              "desc": "Track user login attempts and failures."
+            },
+            {
+              "name": "Access Patterns",
+              "desc": "Analyze user access for anomalies."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "SAML",
+              "logo": "https://example.com/saml-logo.png",
+              "short_desc": "Integrate with SAML-based applications."
+            },
+            {
+              "name": "OAuth2",
+              "logo": "https://example.com/oauth2-logo.png",
+              "short_desc": "Support OAuth2 for API access."
+            }
+          ]
+        },
+        {
+          "name": "OpenLDAP",
+          "logo": "https://example.com/logos/openldap.png",
+          "description": "Centralized authentication and directory services with LDAP.",
+          "features": [
+            {
+              "title": "User Authentication",
+              "logo": "https://example.com/openldap-auth.png",
+              "short_description": "Centralized user authentication."
+            },
+            {
+              "title": "Directory Services",
+              "logo": "https://example.com/openldap-directory.png",
+              "short_description": "Manage user and group directories."
+            },
+            {
+              "title": "TLS Support",
+              "logo": "https://example.com/openldap-tls.png",
+              "short_description": "Secure communication with TLS."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Authentication Logs",
+              "desc": "Monitor authentication attempts."
+            },
+            {
+              "name": "Directory Queries",
+              "desc": "Track queries to the LDAP directory."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Kerberos",
+              "logo": "https://example.com/kerberos-logo.png",
+              "short_desc": "Integrate with Kerberos for authentication."
+            },
+            {
+              "name": "Samba",
+              "logo": "https://example.com/samba-logo.png",
+              "short_desc": "Support Windows authentication via Samba."
+            }
+          ]
+        },
+        {
+          "name": "FreeIPA",
+          "logo": "https://example.com/logos/freeipa.png",
+          "description": "Identity management with LDAP, Kerberos, and DNS integration.",
+          "features": [
+            {
+              "title": "Centralized Authentication",
+              "logo": "https://example.com/freeipa-auth.png",
+              "short_description": "Unified authentication across systems."
+            },
+            {
+              "title": "Role-Based Access Control",
+              "logo": "https://example.com/freeipa-rbac.png",
+              "short_description": "Granular access control policies."
+            },
+            {
+              "title": "Kerberos Support",
+              "logo": "https://example.com/freeipa-kerberos.png",
+              "short_description": "Secure authentication with Kerberos."
+            }
+          ],
+          "analytics": [
+            {
+              "name": "Access Control Logs",
+              "desc": "Track access control policy enforcement."
+            },
+            {
+              "name": "User Activity",
+              "desc": "Monitor user authentication and access."
+            }
+          ],
+          "integrations": [
+            {
+              "name": "Active Directory",
+              "logo": "https://example.com/ad-logo.png",
+              "short_desc": "Sync with Active Directory for compatibility."
+            },
+            {
+              "name": "DNS",
+              "logo": "https://example.com/dns-logo.png",
+              "short_desc": "Manage DNS with identity policies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

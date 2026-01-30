@@ -1,0 +1,37 @@
+category
+name: "productivity"
+logo: "https://example.com/productivity-logo.png"
+
+tool
+name: "Notion"
+logo: "https://example.com/notion-logo.png"
+description: "All-in-one workspace for notes, tasks, and wikis."
+
+features:
+"Databases", "https://example.com/databases.png", "Create relational data tables."
+"Boards", "https://example.com/boards.png", "Organize your content visually."
+
+integrations:
+"Slack", "https://example.com/slack-logo.png", "Send Notion updates to Slack."
+"Google Drive", "https://example.com/drive-logo.png", "Embed drive documents."
+
+analytics:
+"Usage Stats", "Track how often pages are visited."
+"Collaboration Insights", "View who contributes most."
+
+tool
+name: "Trello"
+logo: "https://example.com/trello-logo.png"
+description: "Kanban-style task management tool."
+
+features:
+"Boards", "https://example.com/boards-logo.png", "Organize tasks visually."
+"Labels", "https://example.com/labels-logo.png", "Add custom tags to cards."
+
+integrations:
+"Google Drive", "https://example.com/drive-logo.png", "Attach files directly."
+"Slack", "https://example.com/slack-logo.png", "Receive Trello notifications."
+
+analytics:
+"Card Activity", "Track progress of each task."
+"Board Health", "Monitor backlog and throughput."

@@ -1,0 +1,119 @@
+{
+  "info": {
+    "name": "Neo4j Product Dataset - SamurAI Dojo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"\",\n  \"limit\": 10\n}"
+        },
+        "url": {
+          "raw": "http://3.84.185.33:5000/api/products/search",
+          "protocol": "http",
+          "host": ["3", "84", "185", "33"],
+          "port": "5000",
+          "path": ["api", "products", "search"]
+        }
+      }
+    },
+    {
+      "name": "Search SIEM Products",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"siem\",\n  \"limit\": 5\n}"
+        },
+        "url": {
+          "raw": "http://3.84.185.33:5000/api/products/search",
+          "protocol": "http",
+          "host": ["3", "84", "185", "33"],
+          "port": "5000",
+          "path": ["api", "products", "search"]
+        }
+      }
+    },
+    {
+      "name": "Get Wazuh Product",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://3.84.185.33:5000/api/products/7",
+          "protocol": "http",
+          "host": ["3", "84", "185", "33"],
+          "port": "5000",
+          "path": ["api", "products", "7"]
+        }
+      }
+    },
+    {
+      "name": "Filter Low-Cost Products",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"\",\n  \"filters\": {\n    \"cost_tier\": \"low\"\n  },\n  \"limit\": 20\n}"
+        },
+        "url": {
+          "raw": "http://3.84.185.33:5000/api/products/search",
+          "protocol": "http",
+          "host": ["3", "84", "185", "33"],
+          "port": "5000",
+          "path": ["api", "products", "search"]
+        }
+      }
+    },
+    {
+      "name": "Filter EKS Products",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"\",\n  \"filters\": {\n    \"platform\": \"eks\"\n  },\n  \"limit\": 10\n}"
+        },
+        "url": {
+          "raw": "http://3.84.185.33:5000/api/products/search",
+          "protocol": "http",
+          "host": ["3", "84", "185", "33"],
+          "port": "5000",
+          "path": ["api", "products", "search"]
+        }
+      }
+    }
+  ]
+}

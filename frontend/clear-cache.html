@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear Okta Cache</title>
+</head>
+<body>
+    <h1>Clearing Okta Cache...</h1>
+    <script>
+        // Clear all localStorage
+        localStorage.clear();
+        
+        // Clear all sessionStorage
+        sessionStorage.clear();
+        
+        // Clear specific Okta keys
+        const oktaKeys = [
+            'okta-token-storage',
+            'okta-cache-storage',
+            'okta-shared-transaction-storage'
+        ];
+        
+        oktaKeys.forEach(key => {
+            localStorage.removeItem(key);
+            sessionStorage.removeItem(key);
+        });
+        
+        console.log('Cache cleared successfully');
+        alert('Cache cleared! Please close this tab and restart your dev server.');
+    </script>
+</body>
+</html>

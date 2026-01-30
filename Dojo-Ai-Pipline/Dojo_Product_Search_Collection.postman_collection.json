@@ -1,0 +1,353 @@
+{
+	"info": {
+		"_postman_id": "8823a85b-9149-4141-b3c1-e125b198eef9",
+		"name": "Dojo_Product_Search_Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45930343",
+		"_collection_link": "https://alishba-7259458.postman.co/workspace/Alishba's-Workspace~c89a1a48-251e-421e-8eb6-0942ed3261e4/collection/45930343-8823a85b-9149-4141-b3c1-e125b198eef9?source=collection_link"
+	},
+	"item": [
+		{
+			"name": "product_search_valid_response",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqSGI=",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "session_id",
+						"value": "1",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"organization_type\": \"Health\",\r\n  \"your_role\": \"Security  Analyst\",\r\n  \"organization_size\": \"10-30\",\r\n  \"primary_security_focus\": \"Cloud Security\",\r\n  \"user_prompt\": \"We've been seeing signs of ransomware and need better protection for patient data. Our current antivirus isn't catching everything and we're concerned about HIPAA compliance. We have about $150K budget approved\",\r\n  \"session_id\" : \"1\"\r\n  \r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/api/product-search",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"product-search"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api_status",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqSGI=",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8080/api/status",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"status"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "product_search_invalid_response",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqSGI=",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"organization_type\": \"Health\",\r\n  \"your_role\": \"Security  Analyst\",\r\n  \"organization_size\": \"10-30\",\r\n  \"user_prompt\": \"We've been seeing signs of ransomware and need better protection for patient data. Our current antivirus isn't catching everything and we're concerned about HIPAA compliance. We have about $150K budget approved\",\r\n  \"session_id\" : \"1\"\r\n  \r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/api/product-search",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"product-search"
+					],
+					"query": [
+						{
+							"key": "Content_type",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "invalid_key",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqS",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"organization_type\": \"Health\",\r\n  \"your_role\": \"Security  Analyst\",\r\n  \"organization_size\": \"10-30\",\r\n  \"primary_security_focus\": \"Cloud Security\",\r\n  \"user_prompt\": \"We've been seeing signs of ransomware and need better protection for patient data. Our current antivirus isn't catching everything and we're concerned about HIPAA compliance. We have about $150K budget approved\",\r\n  \"session_id\" : \"1\"\r\n  \r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/api/product-search",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"product-search"
+					],
+					"query": [
+						{
+							"key": "Content_type",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_product_tools",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqSGI=",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"categories\": [\r\n    {\r\n      \"category\": \"designs\",\r\n      \"tools\": [\"Figma\", \"Adobe XD\", \"Sketch\"]\r\n    },\r\n    {\r\n      \"category\": \"security\",\r\n      \"tools\": [\"CrowdStrike Falcon\", \"Prisma Cloud\", \"SentinelOne\"]\r\n    },\r\n    {\r\n      \"category\": \"productivity\",\r\n      \"tools\": [\"Notion\", \"Trello\", \"Asana\"]\r\n    }\r\n  ]\r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:9000/api/get-product-tools",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "9000",
+					"path": [
+						"api",
+						"get-product-tools"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_invalid_product_tools",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqSGI=",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"categories\": [\r\n    {\r\n      \"category\": \"de\",\r\n      \"tools\": [\"abc\", \"AD\", \"Sh\"]\r\n    },\r\n    {\r\n      \"category\": \"security\",\r\n      \"tools\": [\"CrowdStrike Falcon\", \"Prisma Cloud\", \"SentinelOne\"]\r\n    },\r\n    {\r\n      \"category\": \"productiv\",\r\n      \"tools\": [\"Notion\", \"Treo\", \"Asana\"]\r\n    }\r\n  ]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:9000/api/get-product-tools",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "9000",
+					"path": [
+						"api",
+						"get-product-tools"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "null_input_search",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqSGI=",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://127.0.0.1:9000/api/get-product-tools",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "9000",
+					"path": [
+						"api",
+						"get-product-tools"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "missing_payload",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "secret_key",
+						"value": "WGEyUHExVXpFcll3MDhGYjd0NE5HbFZjTTlLZFFqSGI=",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"categories\": [\r\n    {\r\n     \r\n      \"tools\": [\"Figma\", \"Adobe XD\", \"Sketch\"]\r\n    },\r\n    {\r\n    \r\n      \"tools\": [\"CrowdStrike Falcon\", \"Prisma Cloud\", \"SentinelOne\"]\r\n    },\r\n    {\r\n      \"category\": \"productivity\",\r\n      \"tools\": [\"Notion\", \"Trello\", \"Asana\"]\r\n    }\r\n  ]\r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:9000/api/get-product-tools",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "9000",
+					"path": [
+						"api",
+						"get-product-tools"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

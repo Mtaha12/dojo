@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+
+# Environment variables (IMPORTANT: Keep these ignored)
+.env
+env.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs (ignore logs but keep structure)
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Database
+*.sqlite3
+*.db
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Large files & data
+*.csv
+*.json
+!Dojo_Product_Search_Collection.postman_collection.json
+!cybersecurity_stack.json
+!vercel.json

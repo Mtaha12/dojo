@@ -1,0 +1,3428 @@
+{
+  "dataset_version": "3.1",
+  "last_updated": "2025-01-12",
+  "total_products": 34,
+  "licensed_products_count": 8,
+  "open_source_products_count": 26,
+  "products": [
+    {
+      "product_id": 1,
+      "name": "Juniper SRX Series",
+      "category": "Next-Generation Firewall",
+      "vendor": "Juniper Networks (HPE)",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/juniper-srx-logo.png",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 60,
+        "trial_features": "Full advanced security features for 60 days, including IPS, AppSecure, and Content Security for 30 days",
+        "trial_registration_url": "https://www.juniper.net/us/en/dm/download-next-gen-vsrx-firewall-trial.html",
+        "required_credentials": {
+          "license_key": "Retrieved from Juniper portal after registration",
+          "activation_method": "Install via CLI or web interface"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "Firewall",
+          "NGFW",
+          "Network Security",
+          "Threat Prevention"
+        ],
+        "threat_detection_capabilities": [
+          "Intrusion Prevention System (IPS)",
+          "Advanced Threat Prevention",
+          "Malware detection and sandboxing",
+          "Application visibility and control",
+          "SSL/TLS inspection",
+          "Bot detection",
+          "Command and control detection"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "malware_deployment",
+          "dns_tunneling",
+          "recon_full",
+          "service_version",
+          "os_detection"
+        ],
+        "use_cases": [
+          "Enterprise perimeter security",
+          "Data center protection",
+          "Cloud security",
+          "Branch office security",
+          "Zero trust network architecture",
+          "Threat prevention and detection",
+          "Application control and visibility"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "NIST Cybersecurity Framework",
+          "ISO 27001",
+          "SOC 2 Type II",
+          "FISMA"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "Advanced Threat Prevention",
+            "description": "Cloud-delivered threat intelligence and malware sandboxing",
+            "configuration_required": "ATP Cloud license and configuration"
+          },
+          {
+            "name": "Application Security (AppSecure)",
+            "description": "Application visibility, control, and security",
+            "configuration_required": "Enable AppSecure features in security policy"
+          },
+          {
+            "name": "Content Security",
+            "description": "Antivirus, anti-spam, web filtering, and content filtering",
+            "configuration_required": "Content security license and policy configuration"
+          },
+          {
+            "name": "SSL/TLS Inspection",
+            "description": "Decrypt and inspect encrypted traffic",
+            "configuration_required": "SSL proxy configuration and certificates"
+          },
+          {
+            "name": "High Availability",
+            "description": "Active/passive and active/active clustering",
+            "configuration_required": "Chassis cluster configuration"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Threat detection events",
+          "Application usage statistics",
+          "Bandwidth utilization",
+          "Session counts",
+          "Policy hit counts",
+          "Security event logs"
+        ],
+        "visualization_types": [
+          "Dashboard",
+          "Reports",
+          "Real-time monitoring",
+          "Historical trends"
+        ],
+        "export_formats": [
+          "Syslog",
+          "SNMP",
+          "REST API",
+          "CSV"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "Juniper Security Director",
+          "Juniper ATP Cloud",
+          "SIEM platforms (Splunk, ELK, etc.)",
+          "Threat intelligence feeds"
+        ],
+        "management_platforms": [
+          "Juniper Security Director",
+          "Juniper Space Security Director",
+          "NSM (Network and Security Manager)"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "virtual_appliance",
+        "victim_vm": {
+          "os_options": [
+            "VMware ESXi",
+            "KVM",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 16,
+          "min_cpu_cores": 2,
+          "network_interfaces": 2,
+          "installation_commands": {
+            "vmware": "Deploy OVF template from Juniper downloads",
+            "kvm": "qemu-img convert -f vmdk -O qcow2 junos-vsrx.vmdk vsrx.qcow2 && virsh define vsrx.xml"
+          },
+          "verification_commands": {
+            "cli": "show version && show security zones"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Enterprise-grade next-generation firewall with advanced threat prevention, application security, and unified threat management for branch and data center deployments.",
+      "official_website": "https://www.juniper.net/us/en/products/security/srx-series.html",
+      "documentation_url": "https://www.juniper.net/documentation/product/us/en/srx-series/",
+      "github_url": null
+    },
+    {
+      "product_id": 2,
+      "name": "Juniper Mist AI",
+      "category": "AI-Driven Network Security & WiFi Management",
+      "vendor": "Juniper Networks (HPE)",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/juniper-mist-logo.png",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 30,
+        "trial_features": "Full AI-driven network management, WiFi assurance, and security features",
+        "trial_registration_url": "https://www.juniper.net/us/en/trials-demos.html",
+        "required_credentials": {
+          "license_key": "Cloud-based subscription license",
+          "activation_method": "Mist cloud portal registration"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "Network Security",
+          "WiFi Security",
+          "AI Operations",
+          "Network Management"
+        ],
+        "threat_detection_capabilities": [
+          "Rogue AP detection",
+          "Wireless intrusion detection",
+          "Anomaly detection via AI",
+          "Client security posture assessment",
+          "802.1X authentication",
+          "MAC authentication"
+        ],
+        "compatible_attack_scenarios": [
+          "mitm",
+          "network_intrusion",
+          "recon_quick",
+          "recon_full"
+        ],
+        "use_cases": [
+          "Enterprise WiFi security",
+          "Campus network management",
+          "Branch office connectivity",
+          "AI-driven network operations",
+          "User experience monitoring",
+          "Automated troubleshooting"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "ISO 27001",
+          "SOC 2 Type II"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "AI-Driven Operations",
+            "description": "Machine learning for predictive insights and automated remediation",
+            "configuration_required": "Cloud-based AI engine (automatic)"
+          },
+          {
+            "name": "WiFi Assurance",
+            "description": "Real-time monitoring, troubleshooting, and SLA tracking",
+            "configuration_required": "Mist access points and cloud configuration"
+          },
+          {
+            "name": "Rogue AP Detection",
+            "description": "Automatic detection and classification of unauthorized access points",
+            "configuration_required": "Enable security features in Mist portal"
+          },
+          {
+            "name": "User Experience Monitoring",
+            "description": "Per-user, per-device, per-application visibility",
+            "configuration_required": "Client insights enabled"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "User experience scores",
+          "Network performance metrics",
+          "Rogue AP detection events",
+          "Client connectivity statistics",
+          "Application performance",
+          "AI-generated insights"
+        ],
+        "visualization_types": [
+          "AI-powered dashboard",
+          "Real-time alerts",
+          "Historical analytics",
+          "Predictive insights"
+        ],
+        "export_formats": [
+          "REST API",
+          "Webhooks",
+          "Syslog"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "Juniper SRX firewalls",
+          "RADIUS servers",
+          "SIEM platforms",
+          "NAC solutions"
+        ],
+        "management_platforms": [
+          "Mist Cloud",
+          "Juniper Mist Edge",
+          "Third-party network management systems"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "cloud_managed",
+        "victim_vm": {
+          "os_options": [
+            "Cloud-based (no VM required)",
+            "Mist Edge appliance (optional)"
+          ],
+          "min_ram_gb": 0,
+          "min_storage_gb": 0,
+          "min_cpu_cores": 0,
+          "network_interfaces": 0,
+          "installation_commands": {
+            "cloud": "Register at mist.com, claim access points via cloud portal"
+          },
+          "verification_commands": {
+            "cloud": "Check AP status in Mist dashboard"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8000,
+              8080
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "AI-driven wireless network management platform with automated optimization, anomaly detection, and predictive troubleshooting for enterprise WiFi and wired networks.",
+      "official_website": "https://www.juniper.net/us/en/products/cloud-services/mist-ai.html",
+      "documentation_url": "https://www.mist.com/documentation/",
+      "github_url": null
+    },
+    {
+      "product_id": 3,
+      "name": "Palo Alto PA-Series",
+      "category": "Next-Generation Firewall",
+      "vendor": "Palo Alto Networks",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/paloalto-logo.png",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 30,
+        "trial_features": "Full VM-Series firewall features for 30 days in VMware ESXi and KVM environments",
+        "trial_registration_url": "https://www.paloaltonetworks.com/vm-series-trial",
+        "required_credentials": {
+          "license_key": "Auth code from Palo Alto Networks support portal",
+          "activation_method": "Device > Licenses > Activate feature using auth-code"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "Firewall",
+          "NGFW",
+          "Threat Prevention",
+          "Zero Trust"
+        ],
+        "threat_detection_capabilities": [
+          "App-ID (Application identification)",
+          "User-ID (User identification)",
+          "Content-ID (Threat prevention)",
+          "Advanced threat prevention",
+          "WildFire malware analysis",
+          "DNS security",
+          "URL filtering",
+          "Anti-spyware",
+          "Vulnerability protection"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "malware_deployment",
+          "dns_tunneling",
+          "sql_injection",
+          "xss_attack",
+          "web_enum",
+          "recon_full",
+          "service_version"
+        ],
+        "use_cases": [
+          "Enterprise perimeter security",
+          "Data center segmentation",
+          "Cloud security",
+          "Zero trust architecture",
+          "Threat prevention",
+          "Application visibility and control",
+          "Remote access VPN"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "NIST Cybersecurity Framework",
+          "ISO 27001",
+          "SOC 2 Type II",
+          "FISMA",
+          "NERC CIP"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "App-ID",
+            "description": "Application-level visibility and control across all ports and protocols",
+            "configuration_required": "Enabled by default, configure application-based security policies"
+          },
+          {
+            "name": "User-ID",
+            "description": "User and group-based policy enforcement",
+            "configuration_required": "Integrate with Active Directory or other identity sources"
+          },
+          {
+            "name": "WildFire",
+            "description": "Cloud-based malware analysis and prevention",
+            "configuration_required": "WildFire subscription and forwarding configuration"
+          },
+          {
+            "name": "SSL Decryption",
+            "description": "Decrypt and inspect SSL/TLS traffic",
+            "configuration_required": "SSL decryption policy and certificates"
+          },
+          {
+            "name": "High Availability",
+            "description": "Active/passive and active/active HA",
+            "configuration_required": "HA configuration on both firewalls"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Application usage statistics",
+          "Threat detection events",
+          "User activity",
+          "Bandwidth utilization",
+          "Session statistics",
+          "Security policy hits"
+        ],
+        "visualization_types": [
+          "ACC (Application Command Center)",
+          "Reports",
+          "Dashboards",
+          "Real-time monitoring"
+        ],
+        "export_formats": [
+          "Syslog",
+          "SNMP",
+          "REST API",
+          "CSV",
+          "PDF reports"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "Palo Alto Cortex XDR",
+          "Palo Alto Panorama",
+          "SIEM platforms",
+          "Threat intelligence feeds",
+          "Active Directory"
+        ],
+        "management_platforms": [
+          "Panorama (centralized management)",
+          "Prisma Access",
+          "Cortex Data Lake"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "virtual_appliance",
+        "victim_vm": {
+          "os_options": [
+            "VMware ESXi",
+            "KVM",
+            "Hyper-V",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "min_ram_gb": 6,
+          "min_storage_gb": 60,
+          "min_cpu_cores": 2,
+          "network_interfaces": 3,
+          "installation_commands": {
+            "vmware": "Deploy OVA template from Palo Alto Networks support portal",
+            "kvm": "qemu-img convert -f vmdk -O qcow2 PA-VM.vmdk PA-VM.qcow2 && virsh define PA-VM.xml"
+          },
+          "verification_commands": {
+            "cli": "show system info && show high-availability state"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Industry-leading next-generation firewall with App-ID, User-ID, and Content-ID technologies for comprehensive threat prevention and application control.",
+      "official_website": "https://www.paloaltonetworks.com/network-security/next-generation-firewall",
+      "documentation_url": "https://docs.paloaltonetworks.com/",
+      "github_url": null
+    },
+    {
+      "product_id": 4,
+      "name": "Palo Alto Cortex XDR",
+      "category": "Extended Detection and Response (XDR)",
+      "vendor": "Palo Alto Networks",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/cortex-xdr-logo.png",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 30,
+        "trial_features": "Full Cortex XDR Pro features including endpoint protection, detection, and response",
+        "trial_registration_url": "https://www.paloaltonetworks.com/cortex/cortex-xdr-trial",
+        "required_credentials": {
+          "license_key": "Cortex XDR tenant access via Palo Alto portal",
+          "activation_method": "Cloud-based tenant provisioning"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "XDR",
+          "EDR",
+          "Endpoint Security",
+          "Threat Detection",
+          "Incident Response"
+        ],
+        "threat_detection_capabilities": [
+          "Behavioral threat protection",
+          "Exploit prevention",
+          "Malware protection",
+          "Ransomware protection",
+          "Fileless attack detection",
+          "Credential theft prevention",
+          "Machine learning-based detection",
+          "Network traffic analysis",
+          "Cloud workload protection",
+          "Credential dumping tool detection",
+          "Behavioral analysis for post-exploitation activities",
+          "Persistence mechanism detection"
+        ],
+        "compatible_attack_scenarios": [
+          "malware_deployment",
+          "privilege_escalation",
+          "credential_harvesting",
+          "persistence_mechanisms",
+          "lazagne_dump",
+          "post_exploit_persist",
+          "network_intrusion",
+          "mitm",
+          "os-lazagne-local-dump",
+          "os-post-exploit-persistence-ssh-cron"
+        ],
+        "use_cases": [
+          "Endpoint detection and response",
+          "Threat hunting",
+          "Incident investigation",
+          "Ransomware protection",
+          "Zero-day threat detection",
+          "Cloud security",
+          "Managed detection and response (MDR)"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "NIST Cybersecurity Framework",
+          "ISO 27001",
+          "SOC 2 Type II",
+          "CMMC"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "Behavioral Threat Protection",
+            "description": "AI-driven detection of malicious behavior patterns",
+            "configuration_required": "Agent deployment and policy configuration"
+          },
+          {
+            "name": "Exploit Prevention",
+            "description": "Block exploit techniques used in attacks",
+            "configuration_required": "Exploit protection modules enabled"
+          },
+          {
+            "name": "Malware Protection",
+            "description": "Local and cloud-based malware analysis",
+            "configuration_required": "WildFire integration"
+          },
+          {
+            "name": "Incident Response",
+            "description": "Automated response actions and remote remediation",
+            "configuration_required": "Response actions configured in policies"
+          },
+          {
+            "name": "Threat Hunting",
+            "description": "Query-based threat hunting across endpoints and network",
+            "configuration_required": "Cortex Data Lake integration"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Threat detection alerts",
+          "Incident timelines",
+          "Endpoint risk scores",
+          "Attack chain visualization",
+          "User behavior analytics",
+          "Network traffic analysis"
+        ],
+        "visualization_types": [
+          "XDR dashboard",
+          "Incident graphs",
+          "Attack timelines",
+          "Threat intelligence"
+        ],
+        "export_formats": [
+          "REST API",
+          "Syslog",
+          "SIEM integration",
+          "CSV"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "Palo Alto PA-Series firewalls",
+          "Cortex Data Lake",
+          "Third-party SIEM",
+          "Threat intelligence platforms",
+          "Cloud security platforms"
+        ],
+        "management_platforms": [
+          "Cortex XDR console",
+          "Panorama",
+          "Cortex XSOAR (SOAR)"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "agent_based",
+        "victim_vm": {
+          "os_options": [
+            "Windows",
+            "Linux",
+            "macOS",
+            "Android",
+            "iOS"
+          ],
+          "min_ram_gb": 2,
+          "min_storage_gb": 5,
+          "min_cpu_cores": 1,
+          "network_interfaces": 1,
+          "installation_commands": {
+            "windows": "Download agent from Cortex XDR portal, run installer with distribution ID",
+            "linux": "wget <agent_url> && chmod +x cortex_agent_installer && sudo ./cortex_agent_installer"
+          },
+          "verification_commands": {
+            "windows": "Check Cortex XDR service status in Services.msc",
+            "linux": "sudo systemctl status cortex-xdr"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Extended detection and response platform with behavioral analytics, machine learning, and automated threat hunting across endpoints, networks, and cloud environments.",
+      "official_website": "https://www.paloaltonetworks.com/cortex/cortex-xdr",
+      "documentation_url": "https://docs.paloaltonetworks.com/cortex/cortex-xdr.html",
+      "github_url": null
+    },
+    {
+      "product_id": 5,
+      "name": "Fortinet FortiGate",
+      "category": "Next-Generation Firewall",
+      "vendor": "Fortinet",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/fortinet-logo.png",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 15,
+        "trial_features": "Full FortiGate VM features including UTM, IPS, application control, and threat intelligence",
+        "trial_registration_url": "https://www.fortinet.com/support/product-registration",
+        "required_credentials": {
+          "license_key": "FortiCare license file from Fortinet support portal",
+          "activation_method": "Upload license file via GUI or CLI"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "Firewall",
+          "NGFW",
+          "UTM",
+          "SD-WAN",
+          "Threat Prevention"
+        ],
+        "threat_detection_capabilities": [
+          "Intrusion Prevention System (IPS)",
+          "Application control",
+          "Web filtering",
+          "Antivirus and anti-malware",
+          "FortiSandbox integration",
+          "SSL inspection",
+          "Botnet detection",
+          "DNS filtering"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "malware_deployment",
+          "dns_tunneling",
+          "sql_injection",
+          "xss_attack",
+          "web_enum",
+          "recon_full",
+          "service_version"
+        ],
+        "use_cases": [
+          "Enterprise perimeter security",
+          "Data center protection",
+          "SD-WAN deployment",
+          "Cloud security",
+          "Branch office security",
+          "Secure remote access",
+          "Threat prevention"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "NIST Cybersecurity Framework",
+          "ISO 27001",
+          "SOC 2 Type II",
+          "FISMA",
+          "NERC CIP"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "FortiGuard Threat Intelligence",
+            "description": "Real-time threat intelligence and security updates",
+            "configuration_required": "FortiGuard subscription and services enabled"
+          },
+          {
+            "name": "Application Control",
+            "description": "Identify and control over 5,000 applications",
+            "configuration_required": "Application control policies configured"
+          },
+          {
+            "name": "SSL Inspection",
+            "description": "Deep packet inspection of encrypted traffic",
+            "configuration_required": "SSL inspection policies and certificates"
+          },
+          {
+            "name": "SD-WAN",
+            "description": "Integrated SD-WAN with security",
+            "configuration_required": "SD-WAN interfaces and policies configured"
+          },
+          {
+            "name": "High Availability",
+            "description": "Active-passive and active-active clustering",
+            "configuration_required": "HA configuration on both units"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Threat detection events",
+          "Application usage",
+          "Bandwidth utilization",
+          "User activity",
+          "Security policy hits",
+          "SD-WAN performance metrics"
+        ],
+        "visualization_types": [
+          "FortiView dashboards",
+          "Reports",
+          "Real-time monitoring",
+          "Historical analytics"
+        ],
+        "export_formats": [
+          "Syslog",
+          "SNMP",
+          "REST API",
+          "FortiAnalyzer integration"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "FortiAnalyzer",
+          "FortiManager",
+          "FortiSandbox",
+          "FortiAuthenticator",
+          "SIEM platforms"
+        ],
+        "management_platforms": [
+          "FortiManager (centralized management)",
+          "FortiCloud",
+          "Fabric Management Center"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "virtual_appliance",
+        "victim_vm": {
+          "os_options": [
+            "VMware ESXi",
+            "KVM",
+            "Hyper-V",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "min_ram_gb": 2,
+          "min_storage_gb": 10,
+          "min_cpu_cores": 1,
+          "network_interfaces": 2,
+          "installation_commands": {
+            "vmware": "Deploy OVF template from Fortinet support portal",
+            "kvm": "qemu-img convert -f vmdk -O qcow2 fortios.vmdk fortios.qcow2 && virsh define fortios.xml"
+          },
+          "verification_commands": {
+            "cli": "get system status && diagnose sys ha status"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "High-performance next-generation firewall with SD-WAN, advanced threat protection, and SSL inspection powered by purpose-built security processors.",
+      "official_website": "https://www.fortinet.com/products/next-generation-firewall",
+      "documentation_url": "https://docs.fortinet.com/product/fortigate/",
+      "github_url": null
+    },
+    {
+      "product_id": 6,
+      "name": "Fortinet FortiAnalyzer",
+      "category": "SIEM & Log Management",
+      "vendor": "Fortinet",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/fortianalyzer-logo.png",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 15,
+        "trial_features": "Full FortiAnalyzer VM features including log aggregation, analysis, and reporting",
+        "trial_registration_url": "https://www.fortinet.com/support/product-registration",
+        "required_credentials": {
+          "license_key": "FortiCare license file from Fortinet support portal",
+          "activation_method": "Upload license file via GUI"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "SIEM",
+          "Log Management",
+          "Security Analytics",
+          "Compliance Reporting"
+        ],
+        "threat_detection_capabilities": [
+          "Log correlation and analysis",
+          "Threat pattern detection",
+          "Anomaly detection",
+          "Security event correlation",
+          "Compliance violation detection",
+          "Forensic analysis"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "malware_deployment",
+          "privilege_escalation",
+          "credential_harvesting",
+          "persistence_mechanisms",
+          "sql_injection",
+          "xss_attack",
+          "auth-attacks"
+        ],
+        "use_cases": [
+          "Centralized log management",
+          "Security event correlation",
+          "Compliance reporting",
+          "Threat hunting",
+          "Forensic investigation",
+          "Network visibility",
+          "Incident response"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "SOX",
+          "NIST Cybersecurity Framework",
+          "ISO 27001",
+          "SOC 2 Type II",
+          "FISMA"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "Log Aggregation",
+            "description": "Centralized collection and storage of logs from Fortinet devices",
+            "configuration_required": "Configure devices to send logs to FortiAnalyzer"
+          },
+          {
+            "name": "Security Analytics",
+            "description": "Advanced analytics and correlation of security events",
+            "configuration_required": "Enable analytics features and configure correlation rules"
+          },
+          {
+            "name": "Compliance Reporting",
+            "description": "Pre-built and custom compliance reports",
+            "configuration_required": "Configure report templates and schedules"
+          },
+          {
+            "name": "Threat Hunting",
+            "description": "Query-based investigation of security events",
+            "configuration_required": "Access to FortiView and log search"
+          },
+          {
+            "name": "Automated Response",
+            "description": "Trigger actions based on security events",
+            "configuration_required": "Configure automation stitches and playbooks"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Security event statistics",
+          "Threat trends",
+          "User activity",
+          "Application usage",
+          "Bandwidth utilization",
+          "Compliance metrics"
+        ],
+        "visualization_types": [
+          "Dashboards",
+          "Reports",
+          "Charts",
+          "Heat maps",
+          "Topology views"
+        ],
+        "export_formats": [
+          "PDF",
+          "CSV",
+          "HTML",
+          "Syslog",
+          "REST API"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "FortiGate firewalls",
+          "FortiManager",
+          "FortiSandbox",
+          "FortiAuthenticator",
+          "Third-party SIEM",
+          "Threat intelligence platforms"
+        ],
+        "management_platforms": [
+          "FortiManager",
+          "Fabric Management Center",
+          "FortiCloud"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "virtual_appliance",
+        "victim_vm": {
+          "os_options": [
+            "VMware ESXi",
+            "KVM",
+            "Hyper-V",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 100,
+          "min_cpu_cores": 2,
+          "network_interfaces": 1,
+          "installation_commands": {
+            "vmware": "Deploy OVF template from Fortinet support portal",
+            "kvm": "qemu-img convert -f vmdk -O qcow2 fortianalyzer.vmdk fortianalyzer.qcow2 && virsh define fortianalyzer.xml"
+          },
+          "verification_commands": {
+            "cli": "get system status && diagnose test application logd 1"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              1514,
+              1515,
+              9200,
+              5601
+            ],
+            "udp": [
+              514
+            ]
+          }
+        }
+      },
+      "description": "Centralized logging, analytics, and reporting platform for Fortinet Security Fabric with advanced threat intelligence and compliance reporting capabilities.",
+      "official_website": "https://www.fortinet.com/products/management/fortianalyzer",
+      "documentation_url": "https://docs.fortinet.com/product/fortianalyzer/",
+      "github_url": null
+    },
+    {
+      "product_id": 7,
+      "name": "Wazuh",
+      "category": "SIEM & Endpoint Security",
+      "vendor": "Wazuh, Inc.",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/wazuh-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "SIEM",
+          "EDR",
+          "XDR",
+          "File Integrity Monitoring",
+          "Vulnerability Detection"
+        ],
+        "threat_detection_capabilities": [
+          "Intrusion detection",
+          "Malware detection",
+          "Rootkit detection",
+          "File integrity monitoring",
+          "Vulnerability scanning",
+          "Log analysis",
+          "Security configuration assessment",
+          "SSH authentication monitoring",
+          "Credential theft detection",
+          "File integrity monitoring for SSH keys and cron jobs",
+          "Process monitoring for credential dumping tools"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "malware_deployment",
+          "privilege_escalation",
+          "credential_harvesting",
+          "persistence_mechanisms",
+          "lazagne_dump",
+          "post_exploit_persist",
+          "os-ssh-bruteforce-demo",
+          "os-lazagne-local-dump",
+          "os-post-exploit-persistence-ssh-cron"
+        ],
+        "use_cases": [
+          "Security monitoring",
+          "Threat detection and response",
+          "Compliance auditing",
+          "Endpoint security",
+          "Cloud security",
+          "Container security"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "NIST Cybersecurity Framework",
+          "ISO 27001",
+          "SOC 2 Type II",
+          "FISMA"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "server_agent",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 2,
+          "min_storage_gb": 10,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "curl -sO https://packages.wazuh.com/4.x/wazuh-agent_4.3.10-1_amd64.deb && WAZUH_MANAGER='YOUR_WAZUH_MANAGER_IP' dpkg -i ./wazuh-agent_4.3.10-1_amd64.deb"
+          },
+          "verification_commands": {
+            "ubuntu": "systemctl status wazuh-agent"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              1514,
+              1515,
+              9200,
+              5601
+            ],
+            "udp": [
+              514
+            ]
+          }
+        }
+      },
+      "description": "Open-source unified XDR and SIEM platform for threat detection, integrity monitoring, incident response, and compliance with extensive integration capabilities.",
+      "official_website": "https://wazuh.com/",
+      "documentation_url": "https://documentation.wazuh.com/",
+      "github_url": "https://github.com/wazuh/wazuh"
+    },
+    {
+      "product_id": 8,
+      "name": "Security Onion",
+      "category": "SIEM & Network Security Monitoring",
+      "vendor": "Security Onion Solutions, LLC",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/security-onion-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "SIEM",
+          "NSM",
+          "IDS/IPS",
+          "Log Management"
+        ],
+        "threat_detection_capabilities": [
+          "Intrusion detection (Suricata)",
+          "Network traffic analysis (Zeek)",
+          "Log analysis (ELK Stack)",
+          "Endpoint detection (Wazuh)",
+          "Full packet capture"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "malware_deployment",
+          "dns_tunneling",
+          "recon_full",
+          "service_version"
+        ],
+        "use_cases": [
+          "Network security monitoring",
+          "Threat hunting",
+          "Incident response",
+          "Log management",
+          "Compliance auditing"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "NIST Cybersecurity Framework",
+          "ISO 27001"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "CentOS 7",
+            "Rocky Linux 8"
+          ],
+          "min_ram_gb": 12,
+          "min_storage_gb": 200,
+          "min_cpu_cores": 4,
+          "installation_commands": {
+            "centos": "git clone https://github.com/Security-Onion-Solutions/securityonion && cd securityonion && sudo ./so-setup-network"
+          },
+          "verification_commands": {
+            "centos": "sudo so-status"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              1514,
+              1515,
+              9200,
+              5601
+            ],
+            "udp": [
+              514
+            ]
+          }
+        }
+      },
+      "description": "Free Linux distribution for threat hunting, enterprise security monitoring, and log management with integrated network visibility and intrusion detection.",
+      "official_website": "https://securityonionsolutions.com/",
+      "documentation_url": "https://docs.securityonion.net/",
+      "github_url": "https://github.com/Security-Onion-Solutions/securityonion"
+    },
+    {
+      "product_id": 9,
+      "name": "OSSEC",
+      "category": "Host-based Intrusion Detection System (HIDS)",
+      "vendor": "Trend Micro",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/ossec-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "HIDS",
+          "Endpoint Security",
+          "File Integrity Monitoring"
+        ],
+        "threat_detection_capabilities": [
+          "Log analysis",
+          "File integrity monitoring",
+          "Rootkit detection",
+          "Active response",
+          "Registry monitoring",
+          "SSH log analysis",
+          "File integrity monitoring for system files"
+        ],
+        "compatible_attack_scenarios": [
+          "malware_deployment",
+          "privilege_escalation",
+          "persistence_mechanisms",
+          "credential_harvesting",
+          "os-ssh-bruteforce-demo",
+          "os-post-exploit-persistence-ssh-cron"
+        ],
+        "use_cases": [
+          "Host-based intrusion detection",
+          "Compliance auditing",
+          "Server security",
+          "Log monitoring"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "NIST Cybersecurity Framework"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "server_agent",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 5,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install ossec-hids-agent && sudo /var/ossec/bin/agent-auth -m <MANAGER_IP>"
+          },
+          "verification_commands": {
+            "ubuntu": "sudo /var/ossec/bin/ossec-control status"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source host-based intrusion detection system with log analysis, file integrity monitoring, rootkit detection, and real-time alerting capabilities.",
+      "official_website": "https://www.ossec.net/",
+      "documentation_url": "https://www.ossec.net/docs/",
+      "github_url": "https://github.com/ossec/ossec-hids"
+    },
+    {
+      "product_id": 10,
+      "name": "Suricata",
+      "category": "Intrusion Detection System (IDS/IPS)",
+      "vendor": "OISF (Open Information Security Foundation)",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/suricata-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "IDS",
+          "IPS",
+          "NSM"
+        ],
+        "threat_detection_capabilities": [
+          "Intrusion detection",
+          "Intrusion prevention",
+          "Network security monitoring",
+          "Protocol analysis",
+          "File extraction"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "dns_tunneling",
+          "recon_full",
+          "service_version"
+        ],
+        "use_cases": [
+          "Network intrusion detection",
+          "Threat hunting",
+          "Malware detection",
+          "Network forensics"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "NIST Cybersecurity Framework"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 20,
+          "min_cpu_cores": 2,
+          "installation_commands": {
+            "ubuntu": "sudo add-apt-repository ppa:oisf/suricata-stable && sudo apt-get update && sudo apt-get install suricata"
+          },
+          "verification_commands": {
+            "ubuntu": "sudo suricata -T -c /etc/suricata/suricata.yaml -v"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "High-performance network IDS, IPS, and network security monitoring engine with multi-threading, protocol detection, and file extraction capabilities.",
+      "official_website": "https://suricata.io/",
+      "documentation_url": "https://docs.suricata.io/",
+      "github_url": "https://github.com/OISF/suricata"
+    },
+    {
+      "product_id": 11,
+      "name": "Snort",
+      "category": "Intrusion Detection System (IDS/IPS)",
+      "vendor": "Cisco",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/snort-logo.jpg",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "IDS",
+          "IPS",
+          "NSM"
+        ],
+        "threat_detection_capabilities": [
+          "Intrusion detection",
+          "Intrusion prevention",
+          "Protocol analysis",
+          "Packet logging"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "recon_full",
+          "service_version"
+        ],
+        "use_cases": [
+          "Network intrusion detection",
+          "Threat prevention",
+          "Network traffic analysis"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "NIST Cybersecurity Framework"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 20,
+          "min_cpu_cores": 2,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install snort"
+          },
+          "verification_commands": {
+            "ubuntu": "snort -T -c /etc/snort/snort.conf"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Industry-standard open-source intrusion prevention system with real-time traffic analysis, packet logging, and protocol analysis for network security.",
+      "official_website": "https://www.snort.org/",
+      "documentation_url": "https://www.snort.org/documents",
+      "github_url": "https://github.com/snort3/snort3"
+    },
+    {
+      "product_id": 12,
+      "name": "Zeek",
+      "category": "Network Security Monitoring",
+      "vendor": "Zeek Project",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/zeek-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "NSM",
+          "IDS",
+          "Network Forensics"
+        ],
+        "threat_detection_capabilities": [
+          "Network traffic analysis",
+          "Protocol analysis",
+          "Behavioral analysis",
+          "File extraction"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "dns_tunneling",
+          "recon_full",
+          "service_version"
+        ],
+        "use_cases": [
+          "Threat hunting",
+          "Incident response",
+          "Network forensics",
+          "Security research"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "NIST Cybersecurity Framework"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "macOS"
+          ],
+          "min_ram_gb": 8,
+          "min_storage_gb": 100,
+          "min_cpu_cores": 4,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install zeek"
+          },
+          "verification_commands": {
+            "ubuntu": "zeekctl status"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Powerful network security monitoring framework for traffic analysis, protocol detection, and generating comprehensive logs for security investigations.",
+      "official_website": "https://zeek.org/",
+      "documentation_url": "https://docs.zeek.org/",
+      "github_url": "https://github.com/zeek/zeek"
+    },
+    {
+      "product_id": 13,
+      "name": "OpenVAS",
+      "category": "Vulnerability Scanner",
+      "vendor": "Greenbone Networks",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/openvas-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Vulnerability Management",
+          "Vulnerability Scanner"
+        ],
+        "threat_detection_capabilities": [
+          "Vulnerability scanning",
+          "Configuration assessment",
+          "Asset discovery"
+        ],
+        "compatible_attack_scenarios": [
+          "port_scanning",
+          "recon_full",
+          "service_version"
+        ],
+        "use_cases": [
+          "Vulnerability management",
+          "Penetration testing",
+          "Compliance auditing"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "NIST Cybersecurity Framework"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 8,
+          "min_storage_gb": 50,
+          "min_cpu_cores": 4,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install gvm && sudo gvm-setup"
+          },
+          "verification_commands": {
+            "ubuntu": "sudo gvm-check-setup"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9392
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Comprehensive open-source vulnerability scanner with extensive CVE database, authenticated scanning, and detailed vulnerability assessment reports.",
+      "official_website": "https://www.openvas.org/",
+      "documentation_url": "https://docs.greenbone.net/",
+      "github_url": "https://github.com/greenbone/openvas-scanner"
+    },
+    {
+      "product_id": 14,
+      "name": "Nmap",
+      "category": "Network Scanner",
+      "vendor": "Nmap Project",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/nmap-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Network Scanner",
+          "Vulnerability Scanner",
+          "Port Scanner"
+        ],
+        "threat_detection_capabilities": [
+          "Port scanning",
+          "Service detection",
+          "OS detection",
+          "Vulnerability scanning (NSE)"
+        ],
+        "compatible_attack_scenarios": [
+          "port_scanning",
+          "recon_full",
+          "service_version",
+          "os_detection"
+        ],
+        "use_cases": [
+          "Network discovery",
+          "Security auditing",
+          "Penetration testing"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 1,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install nmap"
+          },
+          "verification_commands": {
+            "ubuntu": "nmap --version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9392
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Free network discovery and security auditing tool for port scanning, OS detection, service enumeration, and network inventory management.",
+      "official_website": "https://nmap.org/",
+      "documentation_url": "https://nmap.org/docs.html",
+      "github_url": "https://github.com/nmap/nmap"
+    },
+    {
+      "product_id": 15,
+      "name": "Nikto",
+      "category": "Web Server Scanner",
+      "vendor": "Chris Sullo",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/nikto-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Web Server Scanner",
+          "Vulnerability Scanner"
+        ],
+        "threat_detection_capabilities": [
+          "Web server vulnerability scanning",
+          "Outdated software detection",
+          "Misconfiguration detection"
+        ],
+        "compatible_attack_scenarios": [
+          "web_enum",
+          "service_version"
+        ],
+        "use_cases": [
+          "Web server security auditing",
+          "Penetration testing"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 1,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install nikto"
+          },
+          "verification_commands": {
+            "ubuntu": "nikto -Version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9392
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source web server scanner for detecting dangerous files, outdated software, misconfigurations, and known vulnerabilities in web applications.",
+      "official_website": "https://cirt.net/Nikto2",
+      "documentation_url": "https://github.com/sullo/nikto/wiki",
+      "github_url": "https://github.com/sullo/nikto"
+    },
+    {
+      "product_id": 16,
+      "name": "TheHive",
+      "category": "Incident Response Platform",
+      "vendor": "StrangeBee",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/thehive-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "SOAR",
+          "Incident Response",
+          "Case Management"
+        ],
+        "threat_detection_capabilities": [
+          "Case management",
+          "Task management",
+          "Observable management",
+          "Threat intelligence integration"
+        ],
+        "compatible_attack_scenarios": [],
+        "use_cases": [
+          "Security incident response",
+          "SOC automation",
+          "Threat intelligence management"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 8,
+          "min_storage_gb": 50,
+          "min_cpu_cores": 4,
+          "installation_commands": {
+            "ubuntu": "# See official documentation for detailed installation steps"
+          },
+          "verification_commands": {
+            "ubuntu": "sudo systemctl status thehive"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9000
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Scalable open-source security incident response platform with case management, collaboration tools, and integration with MISP and Cortex analyzers.",
+      "official_website": "https://thehive-project.org/",
+      "documentation_url": "https://docs.thehive-project.org/",
+      "github_url": "https://github.com/TheHive-Project/TheHive"
+    },
+    {
+      "product_id": 17,
+      "name": "MISP",
+      "category": "Threat Intelligence Platform",
+      "vendor": "MISP Project",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/misp-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Threat Intelligence",
+          "Threat Sharing"
+        ],
+        "threat_detection_capabilities": [
+          "Threat intelligence sharing",
+          "Indicator of Compromise (IOC) management",
+          "Threat correlation"
+        ],
+        "compatible_attack_scenarios": [],
+        "use_cases": [
+          "Threat intelligence management",
+          "Threat sharing",
+          "Incident response enrichment"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 8,
+          "min_storage_gb": 50,
+          "min_cpu_cores": 4,
+          "installation_commands": {
+            "ubuntu": "# See official documentation for detailed installation steps"
+          },
+          "verification_commands": {
+            "ubuntu": "# See official documentation"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9000
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source threat intelligence platform for sharing, storing, and correlating indicators of compromise with automated threat sharing capabilities.",
+      "official_website": "https://www.misp-project.org/",
+      "documentation_url": "https://www.misp-project.org/documentation/",
+      "github_url": "https://github.com/MISP/MISP"
+    },
+    {
+      "product_id": 18,
+      "name": "Metasploit Framework",
+      "category": "Penetration Testing",
+      "vendor": "Rapid7",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/metasploit-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Penetration Testing",
+          "Exploitation"
+        ],
+        "threat_detection_capabilities": [
+          "Exploit development",
+          "Payload generation",
+          "Post-exploitation"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "privilege_escalation",
+          "credential_harvesting",
+          "persistence_mechanisms",
+          "sql_injection",
+          "xss_attack",
+          "auth-attacks",
+          "ssh_bruteforce",
+          "lazagne_dump",
+          "post_exploit_persist"
+        ],
+        "use_cases": [
+          "Penetration testing",
+          "Vulnerability validation",
+          "Security research"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 20,
+          "min_cpu_cores": 2,
+          "installation_commands": {
+            "ubuntu": "curl https://raw.githubusercontent.com/rapid7/metasploit-omnibus/master/config/templates/metasploit-framework-wrappers/msfupdate.erb > msfinstall && chmod 755 msfinstall && ./msfinstall"
+          },
+          "verification_commands": {
+            "ubuntu": "msfconsole -v"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              80,
+              443,
+              3000,
+              4444,
+              8080
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "World's most used penetration testing framework with extensive exploit database, payload generation, and post-exploitation modules for security assessments.",
+      "official_website": "https://www.metasploit.com/",
+      "documentation_url": "https://docs.metasploit.com/",
+      "github_url": "https://github.com/rapid7/metasploit-framework"
+    },
+    {
+      "product_id": 19,
+      "name": "Kali Linux",
+      "category": "Penetration Testing Distribution",
+      "vendor": "Offensive Security",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/kali-linux-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Penetration Testing",
+          "Security Auditing",
+          "Digital Forensics"
+        ],
+        "threat_detection_capabilities": [
+          "Over 600 penetration testing tools"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "malware_deployment",
+          "dns_tunneling",
+          "privilege_escalation",
+          "credential_harvesting",
+          "persistence_mechanisms",
+          "sql_injection",
+          "xss_attack",
+          "api_exploitation",
+          "auth_bypass",
+          "ssh_bruteforce",
+          "lazagne_dump",
+          "post_exploit_persist",
+          "web_enum",
+          "recon_full",
+          "service_version",
+          "os_detection"
+        ],
+        "use_cases": [
+          "Penetration testing",
+          "Security research",
+          "Computer forensics",
+          "Reverse engineering"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "os_image",
+        "victim_vm": {
+          "os_options": [
+            "Debian-based Linux"
+          ],
+          "min_ram_gb": 2,
+          "min_storage_gb": 20,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "# Use official Kali Linux ISO image"
+          },
+          "verification_commands": {
+            "ubuntu": "uname -a"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              80,
+              443,
+              3000,
+              4444,
+              8080
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Debian-based Linux distribution with 600+ pre-installed penetration testing and security auditing tools for ethical hacking and forensics.",
+      "official_website": "https://www.kali.org/",
+      "documentation_url": "https://www.kali.org/docs/",
+      "github_url": "https://gitlab.com/kalilinux"
+    },
+    {
+      "product_id": 20,
+      "name": "ClamAV",
+      "category": "Antivirus",
+      "vendor": "Cisco",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/clamav-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Antivirus",
+          "Endpoint Security"
+        ],
+        "threat_detection_capabilities": [
+          "Malware detection",
+          "Virus scanning",
+          "Trojan detection"
+        ],
+        "compatible_attack_scenarios": [
+          "malware_deployment"
+        ],
+        "use_cases": [
+          "Endpoint malware protection",
+          "Email gateway scanning",
+          "Web scanning"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 2,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install clamav clamav-daemon"
+          },
+          "verification_commands": {
+            "ubuntu": "clamscan --version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source antivirus engine for detecting trojans, viruses, malware, and malicious threats with command-line scanner and automatic signature updates.",
+      "official_website": "https://www.clamav.net/",
+      "documentation_url": "https://docs.clamav.net/",
+      "github_url": "https://github.com/Cisco-Talos/clamav"
+    },
+    {
+      "product_id": 21,
+      "name": "YARA",
+      "category": "Malware Identification",
+      "vendor": "VirusTotal",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/yara-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Malware Analysis",
+          "Threat Hunting"
+        ],
+        "threat_detection_capabilities": [
+          "Malware identification based on textual or binary patterns"
+        ],
+        "compatible_attack_scenarios": [
+          "malware_deployment"
+        ],
+        "use_cases": [
+          "Threat hunting",
+          "Incident response",
+          "Malware research"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 1,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install yara"
+          },
+          "verification_commands": {
+            "ubuntu": "yara --version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Pattern matching tool for malware research and detection with custom rule creation for identifying and classifying malware samples.",
+      "official_website": "https://virustotal.github.io/yara/",
+      "documentation_url": "https://yara.readthedocs.io/",
+      "github_url": "https://github.com/VirusTotal/yara"
+    },
+    {
+      "product_id": 22,
+      "name": "Falco",
+      "category": "Container Security",
+      "vendor": "Sysdig",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/falco-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Container Security",
+          "Cloud Native Security",
+          "Runtime Security"
+        ],
+        "threat_detection_capabilities": [
+          "Runtime threat detection for containers and cloud",
+          "Behavioral analysis",
+          "Anomaly detection"
+        ],
+        "compatible_attack_scenarios": [
+          "malware_deployment",
+          "privilege_escalation",
+          "persistence_mechanisms"
+        ],
+        "use_cases": [
+          "Container runtime security",
+          "Cloud workload protection",
+          "Kubernetes security"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "NIST Cybersecurity Framework"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "agent_based",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 2,
+          "min_storage_gb": 10,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "# See official documentation for detailed installation steps"
+          },
+          "verification_commands": {
+            "ubuntu": "sudo falco --version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8765
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Cloud-native runtime security tool for detecting anomalous activity in containers, Kubernetes, and Linux hosts with real-time threat detection.",
+      "official_website": "https://falco.org/",
+      "documentation_url": "https://falco.org/docs/",
+      "github_url": "https://github.com/falcosecurity/falco"
+    },
+    {
+      "product_id": 23,
+      "name": "Trivy",
+      "category": "Container Vulnerability Scanner",
+      "vendor": "Aqua Security",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/trivy-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Container Security",
+          "Vulnerability Scanner"
+        ],
+        "threat_detection_capabilities": [
+          "Vulnerability scanning for container images",
+          "Filesystem scanning",
+          "Git repository scanning"
+        ],
+        "compatible_attack_scenarios": [],
+        "use_cases": [
+          "DevSecOps",
+          "CI/CD security",
+          "Container image scanning"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 1,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install wget apt-transport-https gnupg lsb-release && wget -qO - https://aquasecurity.github.io/trivy-repo/deb/public.key | sudo apt-key add - && echo deb https://aquasecurity.github.io/trivy-repo/deb $(lsb_release -sc) main | sudo tee -a /etc/apt/sources.list.d/trivy.list && sudo apt-get update && sudo apt-get install trivy"
+          },
+          "verification_commands": {
+            "ubuntu": "trivy --version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9392
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Comprehensive open-source vulnerability scanner for containers, filesystems, and Git repositories with support for multiple languages and frameworks.",
+      "official_website": "https://trivy.dev/",
+      "documentation_url": "https://aquasecurity.github.io/trivy/",
+      "github_url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "product_id": 24,
+      "name": "Clair",
+      "category": "Container Vulnerability Scanner",
+      "vendor": "Quay",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/clair-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Container Security",
+          "Vulnerability Scanner"
+        ],
+        "threat_detection_capabilities": [
+          "Static analysis of vulnerabilities in container images"
+        ],
+        "compatible_attack_scenarios": [],
+        "use_cases": [
+          "Container image scanning",
+          "DevSecOps"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 20,
+          "min_cpu_cores": 2,
+          "installation_commands": {
+            "ubuntu": "# See official documentation for detailed installation steps"
+          },
+          "verification_commands": {
+            "ubuntu": "clair -v"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9392
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source container vulnerability analysis service for static analysis of application container images with CVE detection capabilities.",
+      "official_website": "https://quay.github.io/clair/",
+      "documentation_url": "https://quay.github.io/clair/",
+      "github_url": "https://github.com/quay/clair"
+    },
+    {
+      "product_id": 25,
+      "name": "Kube-bench",
+      "category": "Kubernetes Security",
+      "vendor": "Aqua Security",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/kube-bench-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Kubernetes Security",
+          "Compliance"
+        ],
+        "threat_detection_capabilities": [
+          "Checks whether Kubernetes is deployed securely by running the checks documented in the CIS Kubernetes Benchmark"
+        ],
+        "compatible_attack_scenarios": [],
+        "use_cases": [
+          "Kubernetes security auditing",
+          "Compliance checking"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "CIS Controls"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 1,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "# Run as a container on Kubernetes cluster"
+          },
+          "verification_commands": {
+            "ubuntu": "# See official documentation"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8765
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source tool for checking Kubernetes cluster security against CIS Kubernetes Benchmark with automated compliance testing.",
+      "official_website": "https://github.com/aquasecurity/kube-bench",
+      "documentation_url": "https://github.com/aquasecurity/kube-bench/blob/main/docs/running.md",
+      "github_url": "https://github.com/aquasecurity/kube-bench"
+    },
+    {
+      "product_id": 26,
+      "name": "Keycloak",
+      "category": "Identity and Access Management",
+      "vendor": "Red Hat",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/keycloak-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "IAM",
+          "Single Sign-On",
+          "Authentication"
+        ],
+        "threat_detection_capabilities": [
+          "Single Sign-On (SSO)",
+          "Multi-Factor Authentication (MFA)",
+          "Identity brokering",
+          "User federation"
+        ],
+        "compatible_attack_scenarios": [
+          "auth_bypass",
+          "credential_harvesting"
+        ],
+        "use_cases": [
+          "Application security",
+          "API security",
+          "Identity and access management"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "GDPR",
+          "OpenID Connect",
+          "SAML 2.0"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 2,
+          "min_storage_gb": 10,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "# See official documentation for detailed installation steps"
+          },
+          "verification_commands": {
+            "ubuntu": "# See official documentation"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              80,
+              443,
+              8080,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source identity and access management solution with single sign-on, user federation, and multi-factor authentication for modern applications.",
+      "official_website": "https://www.keycloak.org/",
+      "documentation_url": "https://www.keycloak.org/documentation",
+      "github_url": "https://github.com/keycloak/keycloak"
+    },
+    {
+      "product_id": 27,
+      "name": "FreeIPA",
+      "category": "Identity and Access Management",
+      "vendor": "Red Hat",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/freeipa-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "IAM",
+          "Directory Services",
+          "Authentication"
+        ],
+        "threat_detection_capabilities": [
+          "Centralized authentication",
+          "Authorization policies",
+          "Host-based access control"
+        ],
+        "compatible_attack_scenarios": [
+          "auth_bypass",
+          "credential_harvesting"
+        ],
+        "use_cases": [
+          "Identity and access management",
+          "Linux domain controller",
+          "Centralized authentication"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 20,
+          "min_cpu_cores": 2,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install freeipa-server"
+          },
+          "verification_commands": {
+            "ubuntu": "ipa --version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              80,
+              443,
+              8080,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Integrated identity management system combining Linux, 389 Directory Server, MIT Kerberos, NTP, DNS, and certificate management.",
+      "official_website": "https://www.freeipa.org/",
+      "documentation_url": "https://www.freeipa.org/page/Documentation",
+      "github_url": "https://github.com/freeipa/freeipa"
+    },
+    {
+      "product_id": 28,
+      "name": "Fail2Ban",
+      "category": "Intrusion Prevention",
+      "vendor": "Fail2Ban Project",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/fail2ban-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "IPS",
+          "Log Monitoring"
+        ],
+        "threat_detection_capabilities": [
+          "Brute-force attack prevention",
+          "Log monitoring and analysis",
+          "SSH brute-force attack detection",
+          "Automated IP blocking for failed login attempts"
+        ],
+        "compatible_attack_scenarios": [
+          "ssh_bruteforce",
+          "auth-attacks",
+          "os-ssh-bruteforce-demo"
+        ],
+        "use_cases": [
+          "Brute-force attack protection",
+          "Server security"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "standalone",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 1,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install fail2ban"
+          },
+          "verification_commands": {
+            "ubuntu": "fail2ban-client --version"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Intrusion prevention framework that protects servers from brute-force attacks by monitoring log files and banning malicious IP addresses.",
+      "official_website": "https://www.fail2ban.org/",
+      "documentation_url": "https://fail2ban.readthedocs.io/",
+      "github_url": "https://github.com/fail2ban/fail2ban"
+    },
+    {
+      "product_id": 29,
+      "name": "ModSecurity",
+      "category": "Web Application Firewall (WAF)",
+      "vendor": "Trustwave SpiderLabs",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/modsecurity-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "WAF",
+          "Web Security"
+        ],
+        "threat_detection_capabilities": [
+          "SQL injection prevention",
+          "Cross-site scripting (XSS) prevention",
+          "Web attack detection"
+        ],
+        "compatible_attack_scenarios": [
+          "sql_injection",
+          "xss_attack",
+          "web_enum"
+        ],
+        "use_cases": [
+          "Web application security",
+          "API security"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "module",
+        "victim_vm": {
+          "os_options": [
+            "Linux"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 1,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "sudo apt-get install libapache2-mod-security2"
+          },
+          "verification_commands": {
+            "ubuntu": "# Check Apache configuration"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Open-source web application firewall with OWASP Core Rule Set for protecting web applications against common attacks like SQL injection and XSS.",
+      "official_website": "https://modsecurity.org/",
+      "documentation_url": "https://github.com/SpiderLabs/ModSecurity/wiki",
+      "github_url": "https://github.com/SpiderLabs/ModSecurity"
+    },
+    {
+      "product_id": 30,
+      "name": "pfSense",
+      "category": "Firewall & Router",
+      "vendor": "Netgate",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/pfsense-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "Firewall",
+          "Router",
+          "VPN"
+        ],
+        "threat_detection_capabilities": [
+          "Stateful packet inspection",
+          "VPN (IPsec, OpenVPN)",
+          "Intrusion detection (via packages)"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm"
+        ],
+        "use_cases": [
+          "Perimeter firewall",
+          "Router",
+          "VPN gateway"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "os_image",
+        "victim_vm": {
+          "os_options": [
+            "FreeBSD-based"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 8,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "# Use official pfSense ISO image"
+          },
+          "verification_commands": {
+            "ubuntu": "# Check web interface"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Free open-source firewall and router distribution based on FreeBSD with advanced networking features, VPN, and traffic shaping capabilities.",
+      "official_website": "https://www.pfsense.org/",
+      "documentation_url": "https://docs.netgate.com/pfsense/",
+      "github_url": null
+    },
+    {
+      "product_id": 31,
+      "name": "Velociraptor",
+      "category": "Digital Forensics and Incident Response (DFIR)",
+      "vendor": "Rapid7",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/velociraptor-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "DFIR",
+          "Endpoint Security",
+          "Threat Hunting"
+        ],
+        "threat_detection_capabilities": [
+          "Endpoint monitoring",
+          "Forensic artifact collection",
+          "Threat hunting"
+        ],
+        "compatible_attack_scenarios": [
+          "malware_deployment",
+          "privilege_escalation",
+          "persistence_mechanisms",
+          "credential_harvesting"
+        ],
+        "use_cases": [
+          "Incident response",
+          "Threat hunting",
+          "Digital forensics"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "technical_requirements": {
+        "deployment_type": "server_agent",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 1,
+          "min_storage_gb": 5,
+          "min_cpu_cores": 1,
+          "installation_commands": {
+            "ubuntu": "# See official documentation for detailed installation steps"
+          },
+          "verification_commands": {
+            "ubuntu": "# See official documentation"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              9000
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "Advanced digital forensics and incident response tool for endpoint visibility, threat hunting, and artifact collection across enterprise networks.",
+      "official_website": "https://docs.velociraptor.app/",
+      "documentation_url": "https://docs.velociraptor.app/",
+      "github_url": "https://github.com/Velocidex/velociraptor"
+    },
+    {
+      "product_id": 32,
+      "name": "Robust Intelligence AI Firewall",
+      "category": "AI Security & Model Protection",
+      "vendor": "Robust Intelligence",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/robust-intelligence-logo.png",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 30,
+        "trial_features": "Full AI validation and firewall features including adversarial attack detection, prompt injection prevention, and model vulnerability scanning",
+        "trial_registration_url": "https://www.robustintelligence.com/request-demo",
+        "required_credentials": {
+          "license_key": "Cloud-based subscription via Robust Intelligence portal",
+          "activation_method": "API key provisioning through platform"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "AI Security",
+          "ML Model Protection",
+          "LLM Security",
+          "AI Firewall"
+        ],
+        "threat_detection_capabilities": [
+          "Adversarial attack detection",
+          "Prompt injection prevention",
+          "Model extraction detection",
+          "Data poisoning detection",
+          "Membership inference attack detection",
+          "Backdoor trigger detection",
+          "Model bias detection",
+          "Jailbreak attempt detection",
+          "Hallucination detection",
+          "Model watermark forgery detection",
+          "Ownership verification bypass detection"
+        ],
+        "compatible_attack_scenarios": [
+          "bert-adversarial-unicode",
+          "bert-membership-inference",
+          "bert-model-extraction",
+          "crop-backdoor-trigger-discovery",
+          "gemini-prompt-injection",
+          "crop-ownership-forgery"
+        ],
+        "use_cases": [
+          "LLM application security",
+          "ML model validation",
+          "AI risk management",
+          "Generative AI protection",
+          "Model deployment security",
+          "AI compliance and governance",
+          "Production AI monitoring"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "NIST AI Risk Management Framework",
+          "ISO/IEC 42001 (AI Management System)",
+          "EU AI Act",
+          "GDPR (AI-specific)",
+          "SOC 2 Type II"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "AI Firewall",
+            "description": "Real-time protection against adversarial attacks, prompt injections, and jailbreak attempts on LLM applications",
+            "configuration_required": "API integration with LLM endpoints"
+          },
+          {
+            "name": "AI Validation",
+            "description": "Pre-deployment testing for model vulnerabilities including adversarial robustness, bias, and fairness",
+            "configuration_required": "Model upload and test dataset configuration"
+          },
+          {
+            "name": "Adversarial Attack Detection",
+            "description": "Detects adversarial perturbations, unicode attacks, and evasion techniques",
+            "configuration_required": "Model integration and threshold configuration"
+          },
+          {
+            "name": "Prompt Injection Prevention",
+            "description": "Blocks malicious prompts designed to bypass LLM safety guardrails",
+            "configuration_required": "LLM API integration"
+          },
+          {
+            "name": "Model Extraction Protection",
+            "description": "Detects attempts to steal model weights or functionality through query patterns",
+            "configuration_required": "Query monitoring and rate limiting"
+          },
+          {
+            "name": "Backdoor Detection",
+            "description": "Identifies backdoor triggers in models using heatmap analysis and activation patterns",
+            "configuration_required": "Model analysis and trigger dataset"
+          },
+          {
+            "name": "Continuous Monitoring",
+            "description": "Real-time monitoring of AI applications in production for security and safety threats",
+            "configuration_required": "Production API integration"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Adversarial attack attempts",
+          "Prompt injection events",
+          "Model extraction queries",
+          "Bias and fairness scores",
+          "Model performance drift",
+          "Security policy violations",
+          "Risk scores per model"
+        ],
+        "visualization_types": [
+          "Dashboard",
+          "Risk reports",
+          "Real-time alerts",
+          "Compliance reports"
+        ],
+        "export_formats": [
+          "REST API",
+          "Webhooks",
+          "SIEM integration",
+          "CSV"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "SIEM platforms (Splunk, ELK, etc.)",
+          "Cloud security platforms",
+          "API gateways",
+          "Threat intelligence platforms"
+        ],
+        "management_platforms": [
+          "Robust Intelligence Cloud Platform",
+          "MLOps platforms (MLflow, Kubeflow)",
+          "CI/CD pipelines",
+          "F5 Distributed Cloud Services"
+        ],
+        "ai_platforms": [
+          "OpenAI API",
+          "Azure OpenAI",
+          "AWS Bedrock",
+          "Google Vertex AI",
+          "Anthropic Claude",
+          "Hugging Face",
+          "Custom LLM deployments"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "cloud_managed",
+        "victim_vm": {
+          "os_options": [
+            "Cloud-based SaaS (no VM required)",
+            "API integration"
+          ],
+          "min_ram_gb": 0,
+          "min_storage_gb": 0,
+          "min_cpu_cores": 0,
+          "network_interfaces": 0,
+          "installation_commands": {
+            "api": "pip install robustintelligence && ri configure --api-key YOUR_API_KEY"
+          },
+          "verification_commands": {
+            "api": "ri validate --model-path model.pkl"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8000,
+              8080
+            ],
+            "udp": []
+          }
+        }
+      },
+      "description": "AI security platform for protecting LLM applications against prompt injection, model extraction, adversarial attacks, and AI-specific threats with real-time monitoring.",
+      "official_website": "https://www.robustintelligence.com/",
+      "documentation_url": "https://docs.robustintelligence.com/",
+      "github_url": null
+    },
+    {
+      "product_id": 33,
+      "name": "Adversarial Robustness Toolbox (ART)",
+      "category": "AI Security & Adversarial Defense",
+      "vendor": "IBM Research / Linux Foundation AI & Data",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/art-logo.png",
+      "licensing": {
+        "license_type": "free",
+        "license_key_required": false,
+        "dojo_availability": "lab_ready"
+      },
+      "categorization": {
+        "product_categories": [
+          "AI Security",
+          "Adversarial Defense",
+          "ML Model Testing",
+          "Open Source"
+        ],
+        "threat_detection_capabilities": [
+          "Adversarial example generation",
+          "Adversarial attack simulation",
+          "Model robustness evaluation",
+          "Defense mechanism testing",
+          "Evasion attack detection",
+          "Poisoning attack detection",
+          "Extraction attack detection",
+          "Inference attack detection"
+        ],
+        "compatible_attack_scenarios": [
+          "bert-adversarial-unicode",
+          "bert-membership-inference",
+          "bert-model-extraction",
+          "crop-backdoor-trigger-discovery",
+          "crop-ownership-forgery"
+        ],
+        "use_cases": [
+          "ML model security testing",
+          "Adversarial training",
+          "Model robustness evaluation",
+          "Defense mechanism research",
+          "AI red teaming",
+          "Model certification",
+          "Security research"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "NIST AI Risk Management Framework"
+        ],
+        "certifications": [],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "Adversarial Attacks",
+            "description": "Comprehensive library of adversarial attack methods including FGSM, PGD, C&W, DeepFool, and more",
+            "configuration_required": "Model and dataset loading"
+          },
+          {
+            "name": "Defense Mechanisms",
+            "description": "Adversarial training, feature squeezing, spatial smoothing, and other defense techniques",
+            "configuration_required": "Defense strategy selection and training"
+          },
+          {
+            "name": "Robustness Metrics",
+            "description": "Evaluate model robustness using certified defenses and empirical robustness metrics",
+            "configuration_required": "Model evaluation configuration"
+          },
+          {
+            "name": "Poisoning Attacks",
+            "description": "Data poisoning and backdoor attack simulation for training data",
+            "configuration_required": "Training dataset and poisoning strategy"
+          },
+          {
+            "name": "Extraction Attacks",
+            "description": "Model extraction and membership inference attack simulation",
+            "configuration_required": "Target model API access"
+          },
+          {
+            "name": "Multi-Framework Support",
+            "description": "Supports TensorFlow, PyTorch, Keras, scikit-learn, XGBoost, LightGBM, and more",
+            "configuration_required": "Framework-specific model loading"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Adversarial accuracy",
+          "Robustness scores",
+          "Attack success rates",
+          "Defense effectiveness",
+          "Model vulnerability assessment"
+        ],
+        "visualization_types": [
+          "Python plots",
+          "Jupyter notebooks",
+          "Custom visualizations"
+        ],
+        "export_formats": [
+          "NumPy arrays",
+          "CSV",
+          "JSON",
+          "Model files"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "Custom ML pipelines",
+          "MLOps platforms",
+          "Jupyter notebooks"
+        ],
+        "management_platforms": [
+          "MLflow",
+          "Kubeflow",
+          "TensorBoard"
+        ],
+        "ai_platforms": [
+          "TensorFlow",
+          "PyTorch",
+          "Keras",
+          "scikit-learn",
+          "XGBoost",
+          "LightGBM",
+          "Hugging Face Transformers"
+        ]
+      },
+      "technical_requirements": {
+        "deployment_type": "python_library",
+        "victim_vm": {
+          "os_options": [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "min_ram_gb": 4,
+          "min_storage_gb": 10,
+          "min_cpu_cores": 2,
+          "network_interfaces": 0,
+          "installation_commands": {
+            "ubuntu": "pip install adversarial-robustness-toolbox",
+            "with_all_frameworks": "pip install adversarial-robustness-toolbox[all]"
+          },
+          "verification_commands": {
+            "ubuntu": "python3 -c 'import art; print(art.__version__)'"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8000,
+              8080
+            ],
+            "udp": []
+          }
+        }
+      },
+      "example_usage": {
+        "adversarial_attack": "from art.attacks.evasion import FastGradientMethod\nfrom art.estimators.classification import KerasClassifier\n\n# Create classifier\nclassifier = KerasClassifier(model=model)\n\n# Create attack\nattack = FastGradientMethod(estimator=classifier, eps=0.2)\n\n# Generate adversarial examples\nadv_examples = attack.generate(x=x_test)",
+        "adversarial_training": "from art.defences.trainer import AdversarialTrainer\n\n# Create adversarial trainer\ntrainer = AdversarialTrainer(classifier, attacks=attack)\n\n# Train model with adversarial examples\ntrainer.fit(x_train, y_train, nb_epochs=10)",
+        "robustness_evaluation": "from art.metrics import empirical_robustness\n\n# Evaluate robustness\nrobustness = empirical_robustness(classifier, x_test, str_labels=['benign', 'malicious'])"
+      },
+      "description": "Open-source Python library for machine learning security with adversarial attack generation, defense mechanisms, and model robustness evaluation tools.",
+      "official_website": "https://adversarial-robustness-toolbox.org/",
+      "documentation_url": "https://adversarial-robustness-toolbox.readthedocs.io/",
+      "github_url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
+    },
+    {
+      "product_id": 34,
+      "name": "Cisco Secure Firewall (Firepower)",
+      "vendor": "Cisco Systems",
+      "category": "Next-Generation Firewall",
+      "logo": "https://raw.githubusercontent.com/TheSamuraiCorproation/dojo-product-logos/main/cisco-firepower-logo.png",
+      "description": "Industry-leading next-generation firewall with integrated threat intelligence, advanced malware protection, and application visibility and control for comprehensive network security.",
+      "official_website": "https://www.cisco.com/site/us/en/products/security/firewalls/index.html",
+      "documentation_url": "https://www.cisco.com/c/en/us/support/security/firepower-ngfw/series.html",
+      "github_url": null,
+      "version": "7.4",
+      "licensing": {
+        "license_type": "commercial",
+        "license_key_required": true,
+        "dojo_availability": "trial_license_required",
+        "trial_duration_days": 90,
+        "trial_features": "Full NGFW features including threat defense, intrusion prevention, application control, and advanced malware protection",
+        "trial_registration_url": "https://www.cisco.com/site/us/en/products/security/trials-offers.html",
+        "required_credentials": {
+          "license_key": "Smart License registration via Cisco Smart Account",
+          "activation_method": "Cisco Smart Licensing portal or on-premise Smart Software Manager"
+        }
+      },
+      "categorization": {
+        "product_categories": [
+          "NGFW",
+          "Firewall",
+          "IPS",
+          "Threat Prevention",
+          "Network Security"
+        ],
+        "threat_detection_capabilities": [
+          "Network intrusion detection",
+          "Malware detection",
+          "Advanced persistent threat (APT) detection",
+          "Command and control (C2) detection",
+          "Exploit prevention",
+          "File reputation analysis",
+          "Sandboxing",
+          "URL filtering",
+          "DNS security",
+          "SSL/TLS inspection"
+        ],
+        "compatible_attack_scenarios": [
+          "network_intrusion",
+          "port_scanning",
+          "mitm",
+          "malware_deployment",
+          "dns_tunneling",
+          "sql_injection",
+          "xss_attack",
+          "recon-full-tcp-sweep",
+          "recon-quick-top-ports",
+          "service-and-version-detection",
+          "os-detection-nmap"
+        ],
+        "use_cases": [
+          "Perimeter security",
+          "Data center protection",
+          "Branch office security",
+          "Cloud security",
+          "Zero trust network access",
+          "Threat prevention",
+          "Application control",
+          "VPN gateway"
+        ]
+      },
+      "compliance": {
+        "standards_supported": [
+          "PCI DSS",
+          "HIPAA",
+          "GDPR",
+          "NIST Cybersecurity Framework",
+          "ISO 27001",
+          "SOC 2 Type II",
+          "FISMA",
+          "Common Criteria"
+        ],
+        "certifications": [
+          "ICSA Firewall",
+          "ICSA IPS",
+          "Common Criteria EAL4+",
+          "FIPS 140-2"
+        ],
+        "audit_capabilities": true,
+        "data_retention_configurable": true
+      },
+      "features": {
+        "core_features": [
+          {
+            "name": "Next-Generation Firewall",
+            "description": "Stateful firewall with application awareness and user identity integration",
+            "configuration_required": "Policy configuration via Firewall Management Center"
+          },
+          {
+            "name": "Intrusion Prevention System (IPS)",
+            "description": "Snort-based IPS with over 10,000 signatures and custom rule support",
+            "configuration_required": "IPS policy and signature tuning"
+          },
+          {
+            "name": "Advanced Malware Protection (AMP)",
+            "description": "File reputation, sandboxing, and retrospective security for malware detection",
+            "configuration_required": "AMP license and cloud connection"
+          },
+          {
+            "name": "Application Visibility and Control (AVC)",
+            "description": "Deep packet inspection for application identification and control",
+            "configuration_required": "Application policies and filters"
+          },
+          {
+            "name": "URL Filtering",
+            "description": "Web filtering with 80+ categories and reputation-based blocking",
+            "configuration_required": "URL filtering license and policy"
+          },
+          {
+            "name": "SSL/TLS Inspection",
+            "description": "Decrypt and inspect encrypted traffic for hidden threats",
+            "configuration_required": "SSL policy and certificate management"
+          },
+          {
+            "name": "VPN",
+            "description": "Site-to-site and remote access VPN with IPsec and SSL",
+            "configuration_required": "VPN policy and certificate configuration"
+          }
+        ]
+      },
+      "analytics": {
+        "metrics_provided": [
+          "Connection events",
+          "Intrusion events",
+          "Malware events",
+          "File events",
+          "URL filtering events",
+          "Application usage statistics",
+          "User activity",
+          "Threat intelligence",
+          "Performance metrics"
+        ],
+        "visualization_types": [
+          "Dashboard",
+          "Reports",
+          "Event viewer",
+          "Graphs",
+          "Heat maps"
+        ],
+        "export_formats": [
+          "Syslog",
+          "SNMP",
+          "REST API",
+          "CSV",
+          "PDF reports"
+        ]
+      },
+      "integrations": {
+        "security_products": [
+          "Cisco SecureX",
+          "Cisco Threat Response",
+          "Cisco Umbrella",
+          "Cisco Duo",
+          "Cisco ISE",
+          "Splunk",
+          "IBM QRadar",
+          "ArcSight",
+          "Palo Alto Panorama"
+        ],
+        "management_platforms": [
+          "Cisco Firewall Management Center (FMC)",
+          "Cisco Defense Orchestrator (CDO)",
+          "Cisco SecureX",
+          "Cisco DNA Center"
+        ],
+        "ai_platforms": []
+      },
+      "technical_requirements": {
+        "deployment_type": "virtual_appliance",
+        "victim_vm": {
+          "os_options": [
+            "Cisco Firepower Threat Defense (FTD) OS",
+            "VMware ESXi",
+            "KVM",
+            "AWS",
+            "Azure"
+          ],
+          "min_ram_gb": 8,
+          "min_storage_gb": 200,
+          "min_cpu_cores": 4,
+          "network_interfaces": 4,
+          "installation_commands": {
+            "vmware": "Deploy OVA template via vSphere Client, configure management interface, register with FMC",
+            "aws": "Launch from AWS Marketplace, configure network interfaces, register with FMC",
+            "azure": "Deploy from Azure Marketplace, configure VNet, register with FMC"
+          },
+          "verification_commands": {
+            "cli": "show version",
+            "fmc": "Check device registration status in Firewall Management Center"
+          },
+          "required_ports": {
+            "tcp": [
+              22,
+              443,
+              8443
+            ],
+            "udp": []
+          }
+        }
+      }
+    }
+  ]
+}

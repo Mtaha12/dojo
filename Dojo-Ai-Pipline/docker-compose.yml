@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  ai-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dojo-ai-pipeline
+    restart: unless-stopped
+    ports:
+      - "6000:6000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ai-pipeline-cache:/root/.cache
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6000/api/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - dojo-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  ai-pipeline-cache:
+    driver: local
+
+networks:
+  dojo-network:
+    driver: bridge
